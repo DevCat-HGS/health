@@ -3180,5 +3180,42 @@
    "fcp": 360.395,
    "si": 821.3493548333295
   }
+ },
+ {
+  "t": "2026-12-04T16:06:15.636Z",
+  "url": "https://hgsportafolio.site/",
+  "version": "12.8.2",
+  "run": {
+   "id": "47372157711",
+   "url": "https://github.com/DevCat-HGS/health/actions/runs/47372157711"
+  },
+  "mobile": {
+   "runs": 3,
+   "scores": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "lcp": 2605.4907399999997,
+   "cls": 0.0006502527912071297,
+   "tbt": 50,
+   "fcp": 1401.7794599999997,
+   "si": 2594.4989659999937
+  },
+  "desktop": {
+   "runs": 3,
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "lcp": 553.915,
+   "cls": 0.027570809141375854,
+   "tbt": 0,
+   "fcp": 464.01,
+   "si": 1010.4386489509168
+  }
  }
 ]
