@@ -28483,5 +28483,50 @@
     "ok": true
    }
   }
+ },
+ {
+  "t": "2026-12-13T16:37:10.509Z",
+  "r": {
+   "home": {
+    "s": 200,
+    "ms": 301,
+    "ok": true
+   },
+   "home-en": {
+    "s": 200,
+    "ms": 522,
+    "ok": true
+   },
+   "migozz": {
+    "s": 200,
+    "ms": 498,
+    "ok": true
+   },
+   "aria": {
+    "s": 200,
+    "ms": 483,
+    "ok": true
+   },
+   "devpanel": {
+    "s": 200,
+    "ms": 574,
+    "ok": true
+   },
+   "portafolio": {
+    "s": 200,
+    "ms": 594,
+    "ok": true
+   },
+   "docs": {
+    "s": 200,
+    "ms": 830,
+    "ok": true
+   },
+   "health": {
+    "s": 200,
+    "ms": 702,
+    "ok": true
+   }
+  }
  }
 ]
