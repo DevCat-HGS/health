@@ -44233,5 +44233,50 @@
     "ok": true
    }
   }
+ },
+ {
+  "t": "2026-12-20T13:07:37.766Z",
+  "r": {
+   "home": {
+    "s": 200,
+    "ms": 350,
+    "ok": true
+   },
+   "home-en": {
+    "s": 200,
+    "ms": 236,
+    "ok": true
+   },
+   "migozz": {
+    "s": 200,
+    "ms": 394,
+    "ok": true
+   },
+   "aria": {
+    "s": 200,
+    "ms": 376,
+    "ok": true
+   },
+   "devpanel": {
+    "s": 200,
+    "ms": 373,
+    "ok": true
+   },
+   "portafolio": {
+    "s": 200,
+    "ms": 379,
+    "ok": true
+   },
+   "docs": {
+    "s": 200,
+    "ms": 301,
+    "ok": true
+   },
+   "health": {
+    "s": 200,
+    "ms": 304,
+    "ok": true
+   }
+  }
  }
 ]
