@@ -1,9 +1,9 @@
 {
- "t": "2026-12-20T13:33:38.912Z",
+ "t": "2026-12-21T07:07:37.793Z",
  "url": "https://hgsportafolio.site/",
  "run": {
-  "id": "50631820696",
-  "url": "https://github.com/DevCat-HGS/health/actions/runs/50631820696"
+  "id": "50748483709",
+  "url": "https://github.com/DevCat-HGS/health/actions/runs/50748483709"
  },
  "checks": [
   {
@@ -48,19 +48,19 @@
    "id": "tls:hgsportafolio.site",
    "state": "pass",
    "host": "hgsportafolio.site",
-   "daysLeft": 30
+   "daysLeft": 89
   },
   {
    "id": "tls:docs.hgsportafolio.site",
    "state": "pass",
    "host": "docs.hgsportafolio.site",
-   "daysLeft": 31
+   "daysLeft": 30
   },
   {
    "id": "tls:health.hgsportafolio.site",
    "state": "pass",
    "host": "health.hgsportafolio.site",
-   "daysLeft": 31
+   "daysLeft": 30
   }
  ]
 }
